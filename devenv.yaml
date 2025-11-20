@@ -1,0 +1,10 @@
+inputs:
+  emacs-overlay:
+    url: github:nix-community/emacs-overlay
+    inputs:
+      nixpkgs:
+        follows: nixpkgs
+  nixpkgs:
+    url: github:cachix/devenv-nixpkgs/rolling
+  nixpkgs-923e15d2:
+    url: github:nixos/nixpkgs/923e15d2
