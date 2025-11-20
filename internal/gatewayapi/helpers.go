@@ -242,7 +242,7 @@ func GatewayOwnerLabels(namespace, name string) map[string]string {
 	}
 }
 
-// GatewayClassOwnerLabel returns the GatewayCLass Owner label using
+// GatewayClassOwnerLabel returns the GatewayClass Owner label using
 // the provided name as the value.
 func GatewayClassOwnerLabel(name string) map[string]string {
 	return map[string]string{OwningGatewayClassLabel: name}
